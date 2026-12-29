@@ -1,16 +1,22 @@
-## Hi there 👋
+# Ryan Festus
 
-<!--
-**ryanfestus808-web/ryanfestus808-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineering Student | Building digital products with AI, code & creativity.**
 
-Here are some ideas to get you started:
+I'm interested in software engineering, emerging technologies and turning ideas into practical digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Exploring
+- Web Development
+- Artificial Intelligence
+- Software Engineering
+- Digital Innovation
+
+### Selected Projects
+- **REWA** — A software project I'm developing.
+- **RF HUB** — A global business and technology ecosystem in development.
+
+### Current Focus
+Learning, building, experimenting and improving one project at a time.
+
+---
+
+*Ideas into reality. One build at a time.*
